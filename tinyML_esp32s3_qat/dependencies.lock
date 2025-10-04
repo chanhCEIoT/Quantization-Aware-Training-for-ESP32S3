@@ -1,0 +1,17 @@
+dependencies:
+  espressif/esp-nn:
+    dependencies: []
+    source:
+      path: /Users/vochanh/Documents/GitHub/SL_model_comparison/tinyML_esp32s3_qat/components/espressif__esp-nn
+      type: local
+    version: 1.1.1
+  idf:
+    source:
+      type: idf
+    version: 6.0.0
+direct_dependencies:
+- espressif/esp-nn
+- idf
+manifest_hash: df1e6f11c2560af2600c9d28a959434e0cfa47c5b5485d12e59466c74d1ac038
+target: esp32s3
+version: 2.0.0
