@@ -1,13 +1,6 @@
 
 # Quantization Aware Training 
 
-This project explores the application of Quantization-Aware Training (QAT) for compressing an LSTM model to enable efficient deployment on the ESP32-S3 microcontroller.
-
-The study leverages the  [Human Activity Recognition dataset](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones) to evaluate model performance and measure inference latency. Advanced techniques, including Hyperparameter Optimization and Quantization-Aware Training, were employed to enhance classification accuracy while optimizing the computational efficiency of each model layer.
-
-Experimental results demonstra
-# Quantization Aware Training 
-
 This project explores the application of Quantization-Aware Training (QAT) for compressing an LSTM model to enable deployment on the ESP32-S3 microcontroller.
 
 The study leverages the  [Human Activity Recognition dataset](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones) to evaluate model performance and measure inference latency. Advanced techniques, including Hyperparameter Optimization and Quantization-Aware Training, were employed to enhance classification accuracy while optimizing the computational efficiency of each model layer.
