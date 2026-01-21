@@ -5,7 +5,7 @@ This project explores the application of Quantization-Aware Training (QAT) for c
 
 The study leverages the  [Human Activity Recognition dataset](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones) to evaluate model performance and measure inference latency. Advanced techniques, including Hyperparameter Optimization and Quantization-Aware Training, were employed to enhance classification accuracy while optimizing the computational efficiency of each model layer.
 
-Experimental results demonstrate that the baseline model achieved a maximum accuracy of 93.7% on the HAR dataset. After applying the proposed hybrid QAT approach, the quantized model preserved nearly the same performance, also reaching 93.6% accuracy, while being optimized for deployment on microcontrollers.
+Experimental results demonstrate that the baseline model achieved a maximum accuracy of 94% on the HAR dataset. After applying the proposed hybrid QAT approach, the quantized model preserved nearly the same performance, also reaching 93.79% accuracy, while being optimized for deployment on microcontrollers.
 
 ### The implementation workflow is structured into two main stages: ##
 
